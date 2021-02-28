@@ -1,0 +1,13 @@
+<div style="background-color:#a7bcdc; color:#000; min-width:650px; padding:1px; text-align:center; width:100%;">
+'''Starting with SphereServer'''
+</div>
+<div style="min-width:650px; width:100%;">
+	<div style="border-right:1px solid #a7bcdc; float:left; height:100%; margin-right:-1px; width:33%;">
+		<div style="border-bottom:1px solid #a7bcdc; color:#a7bcdc; font-size:18px; padding-left:10px;">
+			'''Setup of Sphere'''
+		</div>
+		<div style="border-bottom:1px solid #a7bcdc; padding:0px 0px 5px 10px;">
+* [[Where to get Sphere]]
+* [[Installing Sphere]]
+* [[Configuring Sphere.ini]]
+		</div>
